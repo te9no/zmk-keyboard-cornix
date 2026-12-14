@@ -342,6 +342,12 @@ src/                               このリポジトリ固有のZMK拡張
 build.yaml                         just.sh/GitHub Actionsのビルド対象
 ```
 
+## 謝辞
+
+Madula量産分の基板製造と実装は、[PCBWay](https://www.pcbway.com/)に支援していただきました。ありがとうございます。
+
+Thanks to [PCBWay](https://www.pcbway.com/) for supporting the PCB fabrication and assembly for the Madula production batch.
+
 ## ライセンス
 
 各ファイルのSPDX表記に従います。
